@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SneakX Product</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f5f5;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 15px 50px;
+    background: black;
+    color: white;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.search-bar {
+    width: 300px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+}
+
+.menu {
+    display: flex;
+    gap: 10px;
+    margin-right: auto;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.dot {
+    color: gray;
+}
+
+.icons {
+    display: flex;
+    gap: 15px;
+}
+
+/* PRODUCT */
+.product-container {
+    display: flex;
+    padding: 40px;
+    gap: 40px;
+}
+
+.product-img img {
+    width: 350px;
+    border-radius: 10px;
+}
+
+.product-details {
+    max-width: 500px;
+}
+
+.price {
+    color: green;
+    font-size: 22px;
+}
+
+/* SIZE */
+.sizes label {
+    margin-right: 10px;
+}
+
+/* BUTTONS */
+.buttons button {
+    padding: 12px 20px;
+    margin-right: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.cart-btn {
+    background: orange;
+    color: white;
+}
+
+.wish-btn {
+    background: black;
+    color: white;
+}
+
+/* INFO + FEEDBACK */
+.info {
+    padding: 20px 40px;
+    background: white;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.rating {
+    font-size: 20px;
+    color: gold;
+}
+
+/* FOOTER */
+.footer {
+    background: black;
+    color: white;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">SneakX</div>
+
+    <input class="search-bar" type="text" placeholder="Search sneakers...">
+
+    <div class="menu">
+        <a href="#">Men</a><span class="dot">•</span>
+        <a href="#">Women</a><span class="dot">•</span>
+        <a href="#">New Arrivals</a>
+    </div>
+
+    <div class="icons">
+        <i class="fa fa-heart"></i>
+        <i class="fa fa-shopping-cart"></i>
+        <i class="fa fa-user"></i>
+    </div>
+</div>
+
+<!-- PRODUCT -->
+<div class="product-container">
+
+    <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=60">
+    </div>
+
+    <div class="product-details">
+        <h2>Nike Air Max 270</h2>
+        <p class="price">₹4,999</p>
+        <p>Comfortable and stylish sneakers perfect for everyday wear.</p>
+
+        <h3>Select Size:</h3>
+        <div class="sizes">
+            <label><input type="radio" name="size"> 7</label>
+            <label><input type="radio" name="size"> 8</label>
+            <label><input type="radio" name="size"> 9</label>
+            <label><input type="radio" name="size"> 10</label>
+        </div>
+
+        <br>
+
+        <div class="buttons">
+            <button class="cart-btn">Add to Cart</button>
+            <button class="wish-btn">❤️ Wishlist</button>
+        </div>
+    </div>
+</div>
+
+<!-- INFO -->
+<div class="info">
+    <h3>Shipping Details</h3>
+    <p>Free delivery within 5-7 days across India.</p>
+
+    <h3>Return & Exchange</h3>
+    <p>Easy 7-day return and exchange policy available.</p>
+
+    <h3>Product Description</h3>
+    <p>High-quality sneakers with breathable fabric and durable sole.</p>
+</div>
+
+<!-- FEEDBACK SECTION (ADDED ✅) -->
+<div class="info">
+    <h3>Customer Feedback</h3>
+
+    <p>Rate this product:</p>
+    <div class="rating">⭐ ⭐ ⭐ ⭐ ⭐</div>
+
+    <textarea placeholder="Write your feedback..." rows="4" style="width:100%; padding:10px; border-radius:5px;"></textarea>
+    <br><br>
+
+    <button style="padding:10px 20px; background:orange; color:white; border:none; border-radius:5px; cursor:pointer;">
+        Submit Feedback
+    </button>
+
+    <hr>
+
+    <h4>Customer Reviews</h4>
+
+    <p><strong>Rahul:</strong> ⭐⭐⭐⭐☆<br> Very comfortable and stylish!</p>
+    <p><strong>Priya:</strong> ⭐⭐⭐⭐⭐<br> Loved the quality and fast delivery.</p>
+    <p><strong>Aman:</strong> ⭐⭐⭐⭐☆<br> Worth the price 👍</p>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+
+    <div>
+        <h3>About Us</h3>
+        <p>Premium sneaker store with top brands.</p>
+    </div>
+
+    <div>
+        <h3>Important Links</h3>
+        <p>Help Center</p>
+        <p>Order Tracking</p>
+        <p>Shipping Info</p>
+    </div>
+
+    <div>
+        <h3>Contact Us</h3>
+        <p>Email: support@sneakx.com</p>
+        <p>Phone: +91 9876543210</p>
+    </div>
+
+</div>
+
+</body>
+</html>
