@@ -1,69 +1,158 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Sneaker Shop</title>
+<meta charset="UTF-8">
+<title>SneakerX</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body { background:#f5f5f5; font-family:Arial; }
+
+.hero {
+    height:300px;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg') center/cover;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.card:hover {
+    transform:scale(1.05);
+    transition:0.3s;
+}
+
+.section-title {
+    margin:30px 0 10px;
+    font-weight:bold;
+}
+
+footer {
+    background:black;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+</style>
 </head>
 
-<body style="font-family: Arial; background:#f2f2f2;">
+<body>
 
-<!-- HEADER -->
-<div style="background:black; color:white; padding:10px;">
-    <h2>Sneaker Shop</h2>
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark bg-dark px-3">
+  <a class="navbar-brand">SneakerX</a>
+  <input class="form-control w-25" placeholder="Search sneakers...">
+</nav>
 
-    <!-- MENU -->
-    <a href="#" style="color:white; margin-right:10px;">Men</a>
-    <a href="#" style="color:white; margin-right:10px;">Women</a>
-    <a href="#" style="color:white; margin-right:10px;">New Arrival</a>
-
-    <br><br>
-    <input type="text" placeholder="Search sneakers..." style="padding:5px;">
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1>🔥 Trending Sneakers 2026</h1>
+    <p>Best Deals | Best Style</p>
+  </div>
 </div>
 
-<!-- PRODUCT 1 -->
-<div style="background:white; margin:20px; padding:15px; width:250px;">
-    <img src="https://images.pexels.com/photos/19090/pexels-photo.jpg" width="200">
-    <h3>Nike Air Max (Men)</h3>
-    <p>Size: 7-10</p>
-    <p>Color: Black</p>
-    <p><b>₹2999</b> <del>₹4999</del></p>
-    <button onclick="alert('Added to Cart')">Add to Cart</button>
-    <button onclick="alert('Added to Wishlist')">♥</button>
+<div class="container">
+
+<!-- MEN SECTION -->
+<h3 class="section-title">👟 Men Collection</h3>
+<div class="row">
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="https://images.pexels.com/photos/19090/pexels-photo.jpg">
+<div class="card-body">
+<h5>Nike Air Max</h5>
+<p><b class="text-success">₹2999</b> <del>₹4999</del></p>
+<button class="btn btn-warning">Add to Cart</button>
+</div>
+</div>
 </div>
 
-<!-- PRODUCT 2 -->
-<div style="background:white; margin:20px; padding:15px; width:250px;">
-    <img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg" width="200">
-    <h3>Adidas Ultraboost (Women)</h3>
-    <p>Size: 6-9</p>
-    <p>Color: White</p>
-    <p><b>₹3499</b> <del>₹5999</del></p>
-    <button onclick="alert('Added to Cart')">Add to Cart</button>
-    <button onclick="alert('Added to Wishlist')">♥</button>
+<div class="col-md-4">
+<div class="card shadow">
+<img src="https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg">
+<div class="card-body">
+<h5>Puma Sport</h5>
+<p><b class="text-success">₹2499</b></p>
+<button class="btn btn-warning">Add to Cart</button>
+</div>
+</div>
 </div>
 
-<!-- PRODUCT 3 -->
-<div style="background:white; margin:20px; padding:15px; width:250px;">
-    <img src="https://images.pexels.com/photos/267202/pexels-photo-267202.jpeg" width="200">
-    <h3>Puma Shoes (New Arrival)</h3>
-    <p>Size: 7-9</p>
-    <p>Color: Blue</p>
-    <p><b>₹2199</b> <del>₹3999</del></p>
-    <button onclick="alert('Added to Cart')">Add to Cart</button>
-    <button onclick="alert('Added to Wishlist')">♥</button>
+</div>
+
+<!-- WOMEN SECTION -->
+<h3 class="section-title">👟 Women Collection</h3>
+<div class="row">
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg">
+<div class="card-body">
+<h5>Adidas Ultraboost</h5>
+<p><b class="text-success">₹3499</b></p>
+<button class="btn btn-warning">Add to Cart</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="https://images.pexels.com/photos/267202/pexels-photo-267202.jpeg">
+<div class="card-body">
+<h5>Fila Trend</h5>
+<p><b class="text-success">₹1999</b></p>
+<button class="btn btn-warning">Add to Cart</button>
+</div>
+</div>
+</div>
+
+</div>
+
+<!-- NEW ARRIVAL -->
+<h3 class="section-title">🔥 New Arrival</h3>
+<div class="row">
+
+<div class="col-md-4">
+<div class="card shadow">
+<img src="https://images.pexels.com/photos/19090/pexels-photo.jpg">
+<div class="card-body">
+<h5>Reebok Classic</h5>
+<p><b class="text-success">₹1899</b></p>
+<button class="btn btn-warning">Add to Cart</button>
+</div>
+</div>
+</div>
+
+</div>
+
+<!-- OFFERS -->
+<h3 class="section-title">💥 Special Offers</h3>
+<div class="alert alert-success">
+Flat 50% OFF on selected sneakers!
+</div>
+
+<!-- WHY CHOOSE US -->
+<h3 class="section-title">⭐ Why Choose Us</h3>
+<ul>
+<li>✔ Free Shipping</li>
+<li>✔ Easy Return</li>
+<li>✔ 100% Original Products</li>
+<li>✔ Fast Delivery</li>
+</ul>
+
 </div>
 
 <!-- FOOTER -->
-<div style="background:black; color:white; padding:15px;">
-    <h3>Contact</h3>
-    <p>Phone: 9876543210</p>
-    <p>Email: sneakershop@gmail.com</p>
-
-    <h3>Shipping</h3>
-    <p>Free delivery in 5-7 days</p>
-
-    <h3>Return & Exchange</h3>
-    <p>7 days return policy</p>
-</div>
+<footer>
+<h5>Contact</h5>
+<p>📞 9876543210 | 📧 sneakershop@gmail.com</p>
+<p>🚚 Free Shipping | 🔁 7 Days Return</p>
+</footer>
 
 </body>
 </html>
